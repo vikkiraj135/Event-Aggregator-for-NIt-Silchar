@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event aggregator Nit Silchar</title>
+    <link rel="stylesheet" href="style.css">
+         <script src="script.js" defer></script> 
+</head>
+<body>
+ <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h1>NIT Silchar Events</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Discover Events at NIT Silchar</h2>
+                <p>Find and participate in all the exciting festivals and technical events happening on campus</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Search for events...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Filters Section -->
+        <section class="filters">
+            <h3>Filter by Event Type</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active">All Events</button>
+                <button class="filter-btn">Incandescence</button>
+                <button class="filter-btn">Tecnoesis</button>
+                <button class="filter-btn">Bihu</button>
+                <button class="filter-btn">Chhath</button>
+                <button class="filter-btn">Posua</button>
+                <button class="filter-btn">Oikyotaan</button>
+                <button class="filter-btn">Other Fests</button>
+            </div>
+        </section>
+
+        <!-- Events Grid -->
+        <section class="events-grid" id="events-container">
+            <!-- Event cards will be generated here -->
+        </section>
+    </main>
+
+    <!-- Event Detail Modal -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title">Event Title</h2>
+                <p class="modal-date" id="modal-date">Date: Loading...</p>
+                <p id="modal-location">Location: Loading...</p>
+            </div>
+            <div class="modal-image">
+                <img id="modal-image" src="" alt="Event Image">
+            </div>
+            <p class="modal-description" id="modal-description">Event description will be loaded here...</p>
+            <div class="modal-actions">
+                <button class="register-btn">Register for Event</button>
+                <button class="share-btn">Share Event</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h2>NIT Silchar Events</h2>
+                </div>
+                <p>Stay updated with all the events happening at NIT Silchar</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <p>&copy; 2023 NIT Silchar Event Aggregator. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
